@@ -82,7 +82,7 @@ jobs:
 
     - name: Run all tests with coverage
       run: |
-        uv run python scripts/test.py coverage -n 8
+        uv run python scripts/test.py coverage -n 4
 
     - name: Upload coverage to Codecov
       uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
